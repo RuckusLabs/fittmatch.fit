@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024" role="img" aria-labelledby="fm-title">
+  <title id="fm-title">FittMatch FM</title>
+  <rect width="100" height="100" rx="23" fill="#FF3347"/>
+  <g transform="translate(10.98 32.7) scale(1.116)">
+    <path id="F" fill="#111218" d="M1.1647 28.8L10.48234 3.2L13.68234 0H34.39705L31.12132 9H17.94892L16.38384 13.3H29.55624L26.28051 22.3H13.10811L9.5776 32H4.3647Z"/>
+    <path id="M" fill="#FFFFFF" d="M24.98477 32L36.63182 0H44.51142L48.19662 10.125L60.26313 0H65.01712L68.21712 3.2L58.89948 28.8L55.69948 32H48.15717L53.44608 17.46885L44.13549 25.28136L40.57162 15.48972L34.56237 32Z"/>
+  </g>
+</svg>

@@ -1,189 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FittMatch — Where Fitness Pros & Gyms Connect</title>
-  <meta name="description" content="FittMatch is the two-sided marketplace connecting fitness coaches with gyms and studios. Discover jobs and coaches, save searches, share video profiles, and manage hiring from first message to offer." />
-  <link rel="canonical" href="https://fittmatch.fit/" />
-  <link rel="icon" type="image/png" sizes="48x48" href="favicon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FittMatch | Find a fitness coach or coaching job</title>
+  <meta name="description" content="Find a coach, hire for your studio or apply for a fitness job. Compare schedules, connect and plan interviews in FittMatch for iPhone.">
+  <link rel="canonical" href="https://fittmatch.fit/">
+  <meta name="theme-color" content="#111218">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FittMatch | Find a coach. Land a job.">
+  <meta property="og:description" content="Meet fitness coaches, explore openings and set up an interview from your iPhone.">
+  <meta property="og:image" content="https://fittmatch.fit/assets/social/home.jpg">
+  <meta property="og:image:alt" content="A coach and studio owner meeting at a gym">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" sizes="48x48">
+  <link rel="icon" href="assets/fm.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" href="assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
 </head>
-<body>
-
-  <!-- Nav -->
-  <nav class="nav" role="navigation" aria-label="Main">
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="nav" aria-label="Main">
     <div class="container nav-inner">
-      <a href="index.html" class="nav-logo">Fitt<span>Match</span></a>
+      <a href="/" aria-label="FittMatch home"><img class="brand" src="assets/fittmatch-ink.svg" width="180" height="39" alt="FittMatch"></a>
       <ul class="nav-links">
-        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
         <li><a href="#features">Features</a></li>
-        <li>
-          <a href="https://testflight.apple.com/join/4PXhuby6" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">Join the Beta</a>
-        </li>
+        <li><a href="#support">Support</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://testflight.apple.com/join/4PXhuby6" class="btn beta">Join the beta <span aria-hidden="true">↗</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
     </div>
     <div class="mobile-nav" id="mobile-nav">
-      <a href="#how-it-works">How It Works</a>
-      <a href="#features">Features</a>
-      <a href="https://testflight.apple.com/join/4PXhuby6" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join the Beta</a>
+      <a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#support">Support</a>
     </div>
   </nav>
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <h1>Where Fitness Pros<br>&amp; Gyms Connect</h1>
-      <p class="hero-sub">FittMatch is the swipe-to-hire marketplace built for the fitness industry. Discover your next opportunity, start a conversation, and keep every step of hiring in one place.</p>
-      <div class="hero-actions">
-        <a href="https://testflight.apple.com/join/4PXhuby6" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><rect x="3" y="19" width="18" height="2" rx="1"/></svg>
-          Join the Beta
-        </a>
-        <a href="#how-it-works" class="btn btn-ghost">See How It Works</a>
-      </div>
-      <div class="hero-badge">
-        <div class="hero-badge-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Free coach essentials
-        </div>
-        <div class="hero-badge-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Saved searches &amp; alerts
-        </div>
-        <div class="hero-badge-item">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          Hiring progress updates
+  <main id="main">
+    <section class="intro">
+      <picture class="studio"><source media="(min-width:761px) and (max-width:1099px)" srcset="assets/studio-wide.webp"><img src="assets/studio.webp" fetchpriority="high" alt="A strength coach and a studio owner greet each other in a weight room."></picture>
+      <div class="container">
+        <div class="lead">
+          <h1>Find a coach.<br><em>Land a job.</em></h1>
+          <p>Meet a trainer who fits your schedule or find your next coaching role at a gym or studio.</p>
+          <div class="actions">
+            <a class="btn beta" href="https://testflight.apple.com/join/4PXhuby6">Join the iPhone beta <span aria-hidden="true">↗</span></a>
+            <a class="watch" data-preview="both" href="assets/both.mp4"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="currentColor" d="M12 9v12l9-6z"/></svg>Watch 18s preview</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- How It Works -->
-  <section class="section steps" id="how-it-works">
-    <div class="container">
-      <span class="section-label">How It Works</span>
-      <h2 class="section-heading">From discovery to your next fit</h2>
-      <p class="section-sub">Show what makes you a great fit, connect with the right people, and move the conversation forward.</p>
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-number">1</div>
-          <h3>Create Your Profile</h3>
-          <p>Coaches showcase certifications, specialties, photos, and an intro video. Gyms and studios share their culture and post jobs with hourly or salary pay.</p>
+    </section>
+    <section class="tour container" id="how-it-works" aria-labelledby="tour-title">
+      <div class="role-copy">
+        <p class="kicker">How it works</p>
+        <h2 id="tour-title">What brings you here?</h2>
+        <div class="switcher" role="group" aria-label="Choose your path">
+          <button type="button" aria-controls="clients" aria-pressed="true">Find a coach</button>
+          <button type="button" aria-controls="coaches" aria-pressed="false">Find a job</button>
         </div>
-        <div class="step-card">
-          <div class="step-number">2</div>
-          <h3>Swipe &amp; Match</h3>
-          <p>Browse jobs or coaches by location and specialty. Like a promising fit, save your search, and find mutual matches or send a message request.</p>
+        <div id="clients">
+          <ol>
+            <li><h3>Start with your schedule</h3><p>Filter by location, specialty and availability. Check a coach’s experience, listed certifications and intro video.</p></li>
+            <li><h3>Send a personal request</h3><p>Tell a trainer what you want to work on. Hiring for a team? Post a job with the hours, pay range and requirements.</p></li>
+            <li><h3>Keep hiring organized</h3><p>Review applicants, keep private notes and move candidates through interviews and offers to a hire.</p></li>
+          </ol>
+          <a class="watch" href="assets/client.mp4" data-preview="client">Watch the client preview <span aria-hidden="true">→</span></a>
         </div>
-        <div class="step-card">
-          <div class="step-number">3</div>
-          <h3>Connect &amp; Keep Moving</h3>
-          <p>Share jobs and propose interviews in chat, then follow hiring progress through to an offer. Coaches message free; gyms and studios need Client Pro to send messages.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Features -->
-  <section class="section" id="features">
-    <div class="container">
-      <span class="section-label">Features</span>
-      <h2 class="section-heading">Built for fitness, not generic hiring</h2>
-      <p class="section-sub">Everything the industry needs, nothing it doesn't.</p>
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/options-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Discovery That Fits</h3>
-          <p>Find coaches by specialty and experience, or jobs by facility type and minimum pay. Search by location, including gyms and listings with multiple cities.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/search-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Saved Searches &amp; Weekly Updates</h3>
-          <p>Save your favorite filters and return to them anytime. Opt into weekly email digests to hear about new coaches or jobs that match your searches.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/videocam-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Profiles with Personality</h3>
-          <p>Bring your experience to life with photos, certifications, and a coach intro video. Photo and video uploads keep going while you explore the app.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/chatbubbles-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>More Than a Message</h3>
-          <p>Connect through mutual matches or message requests you can accept or decline. Share photos and job listings, react to messages, and propose interviews right in chat.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/clipboard-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>A Pipeline for Every Job</h3>
-          <p>Keep applicants organized from new application to interview, offer, and hire. Gyms can add private notes, while coaches see their application status and receive stage-change notifications.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/notifications-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Updates You Control</h3>
-          <p>Stay up to date on matches, messages, and hiring progress. Choose your notification preferences and clear notifications individually or several at once.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/flash-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Client Pro for Gyms &amp; Studios</h3>
-          <p>Unlock unlimited daily swipes, send messages to coaches, and see your full applicant list. Keep recruiting moving from the first introduction to your next hire.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">
-            <img src="assets/icons/star-outline.svg" width="24" height="24" alt="" />
-          </div>
-          <h3>Optional Coach Pro</h3>
-          <p>Discover and message for free. Upgrade to see which gyms are interested in you and use Super Likes to highlight the opportunities you want most.</p>
+        <div id="coaches" hidden>
+          <ol>
+            <li><h3>Show how you coach</h3><p>Build a profile with your specialties, certifications, availability, photos and a short introduction video.</p></li>
+            <li><h3>Apply on your terms</h3><p>Compare shifts, pay and requirements. Review your profile and add a personal note before sending it.</p></li>
+            <li><h3>Follow your applications</h3><p>See which jobs are under review, respond to invitations and pick a time to meet in chat.</p></li>
+          </ol>
+          <a class="watch" href="assets/coach.mp4" data-preview="coach">Watch the coach preview <span aria-hidden="true">→</span></a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Join the Beta -->
-  <section class="download" id="download">
-    <div class="container">
-      <h2>Find your fit. Join the beta.</h2>
-      <p>Try FittMatch on iOS through TestFlight and help shape what comes next. Join the beta to explore the app and share your feedback.</p>
-      <a href="https://testflight.apple.com/join/4PXhuby6" class="app-store-btn" target="_blank" rel="noopener noreferrer">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        <span class="app-store-label">
-          <small>Available on TestFlight</small>
-          <strong>Join the Beta</strong>
-        </span>
-      </a>
-    </div>
-  </section>
-
-  <!-- Footer -->
+      <div class="phones">
+        <img id="role-shot" src="assets/client.webp" width="786" height="1637" loading="lazy" alt="Maya’s demo strength coach profile in Discover">
+      </div>
+    </section>
+    <section id="features" class="features">
+      <div class="container">
+        <div class="wide-shot"><img src="assets/duo.webp" loading="lazy" width="1560" height="1115" alt="FittMatch on an open iPhone Duo, with schedule filters next to a demo coach profile"></div>
+        <div>
+          <p class="kicker">Discovery</p>
+          <h2>Keep your search going.</h2>
+          <p>Browse without an account. Swipe right to review, skip a card or undo your last skip. On an open iPhone Duo, adjust your filters beside the results.</p>
+          <p>Sign in to save a search and opt in to weekly email updates.</p>
+        </div>
+      </div>
+    </section>
+    <section class="connect container">
+      <div>
+        <p class="kicker">Messages</p>
+        <h2>From a match to a meeting.</h2>
+        <p>Keep the job details and the conversation together. Share photos, propose an interview time and add it to your calendar.</p>
+        <p>Filter your inbox to see unread messages and requests. Archive conversations when you’re done.</p>
+      </div>
+      <div class="pair">
+        <img src="assets/client-match.webp" width="786" height="1637" loading="lazy" alt="A new match between Maya and Form Athletics">
+        <img src="assets/coach-chat.webp" width="786" height="1637" loading="lazy" alt="A demo interview proposal in a chat">
+      </div>
+    </section>
+    <section id="support" class="support">
+      <div class="container">
+        <div><p class="kicker">Support</p><h2>Need a hand?</h2><a href="mailto:support@fittmatch.fit">support@fittmatch.fit</a></div>
+        <div>
+          <details><summary>How do I join the beta?</summary><p>Install TestFlight on your iPhone and open the <a href="https://testflight.apple.com/join/4PXhuby6">FittMatch invitation</a>. FittMatch is for adults 18 and older. Approved beta accounts get seven days of complimentary Pro access.</p></details>
+          <details><summary>Can I browse before signing up?</summary><p>Yes. Choose Find a job or Find a coach. To apply, connect or post a role, sign in with Apple, Google or an eight-digit email code.</p></details>
+          <details><summary>Do I need to run a gym to find a coach?</summary><p>No. Individuals can send a connection request directly. You only need a listing if you want to advertise a job.</p></details>
+          <details><summary>How do I control my profile or delete my account?</summary><p>Coaches can turn off Open to offers in Settings. To delete your account, use the account deletion option in Settings. See the <a href="privacy.html">privacy policy</a> for data retention details.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
   <footer class="footer">
     <div class="container footer-inner">
-      <span class="footer-logo">Fitt<span>Match</span></span>
-      <ul class="footer-links">
-        <li><a href="#how-it-works">How It Works</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="terms.html">Terms &amp; Conditions</a></li>
-      </ul>
-      <p class="footer-copy">&copy; 2026 FittMatch. All rights reserved.</p>
+      <a href="/"><img src="assets/fittmatch-light.svg" width="160" height="35" alt="FittMatch"></a>
+      <ul class="footer-links"><li><a href="#support">Support</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul>
+      <p class="footer-copy">© 2026 FittMatch. Screens and previews use demo profiles.</p>
     </div>
   </footer>
-
-  <script src="main.js"></script>
+  <dialog id="player" aria-labelledby="preview-title">
+    <div class="player-bar"><h2 id="preview-title">FittMatch preview</h2><form method="dialog"><button aria-label="Close preview">×</button></form></div>
+    <video controls playsinline preload="none" aria-describedby="preview-desc"></video>
+    <p id="preview-desc">A coach and client connect and arrange an interview. Music only.</p>
+  </dialog>
 </body>
 </html>
