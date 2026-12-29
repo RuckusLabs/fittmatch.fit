@@ -26,8 +26,8 @@ for (const choice of choices) {
       document.getElementById(item.getAttribute('aria-controls')).hidden = item !== choice;
     }
     const coach = choice.getAttribute('aria-controls') === 'coaches';
-    roleImage.src = coach ? 'assets/coach.webp' : 'assets/client.webp';
-    roleImage.alt = coach ? 'A demo strength coach job at Form Athletics' : 'Maya’s demo strength coach profile in Discover';
+    roleImage.src = choice.dataset.shot || (coach ? 'assets/coach.webp' : 'assets/client.webp');
+    roleImage.alt = choice.dataset.alt || (coach ? 'A demo strength coach job at Form Athletics' : 'Maya’s demo strength coach profile in Discover');
   });
 }
 
@@ -44,8 +44,8 @@ if (player && typeof player.showModal === 'function') {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       const [title, summary] = descriptions[link.dataset.preview];
-      player.querySelector('h2').textContent = title + ' preview';
-      player.querySelector('p').textContent = summary + ' Music only.';
+      player.querySelector('h2').textContent = (link.dataset.title || title) + ' preview';
+      player.querySelector('p').textContent = (link.dataset.description || summary) + ' Music only.';
       movie.src = link.href;
       player.showModal();
       movie.play().catch(() => { /* Native play controls remain available. */ });

@@ -280,6 +280,8 @@ p { color: var(--ink2); }
 .lead { position: relative; padding-block: 90px; }
 .home h1, .home h2 { font-weight: 820; letter-spacing: -.048em; line-height: 1.02; text-wrap: balance; }
 .home h1 { font-size: clamp(62px, 6.55vw, 103px); }
+.pilates h1 { font-size: min(6vw, 94px); }
+.pilates .studio img { object-position: 46% center; }
 .home em { color: var(--action); font-style: normal; }
 .home h2 { font-size: clamp(42px, 4vw, 62px); }
 .lead p { color: #e3e4eb; line-height: 1.46; font-size: clamp(19px, 1.54vw, 24px); width: min(38vw, 468px); margin-top: 26px; }
@@ -345,6 +347,9 @@ p { color: var(--ink2); }
 @media (min-width: 761px) and (max-width: 1099px) {
   .studio img { object-position: 44% center; }
 }
+@media (min-width: 901px) and (max-width: 960px) {
+  .pilates .actions { flex-direction: column; align-items: flex-start; margin-top: 24px; }
+}
 @media (max-width: 900px) {
   .home .nav-links { display: none; }
   .home .hamburger { display: flex; }
@@ -364,6 +369,7 @@ p { color: var(--ink2); }
   .studio img { object-position: center 32%; clip-path: polygon(0 0,100% 0,100% 85%,0 97%); }
   .lead { padding-block: 26px 46px; }
   .home h1 { font-size: clamp(42px, 13.2vw, 72px); }
+  .pilates h1 { font-size: min(12.5vw, 72px); }
   .home h2 { font-size: clamp(36px, 9.4vw, 52px); }
   .lead p { width: auto; font-size: 18px; margin-top: 17px; }
   .actions { flex-direction: row; align-items: center; gap: 17px; }
